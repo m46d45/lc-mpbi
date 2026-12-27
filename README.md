@@ -12,6 +12,7 @@ Deployed via Vercel from this repository: https://lc-mpbi.vercel.app
 ## Structure
 
 - `index.html` — single-page site (About, How to Participate, Resources, Benchmark, Contact)
+- `quick-start.html`: one-page Quick-Start Guide (minimum path in 3 steps, optional full path), served at /quick-start
 - Status ladder: Existed → Joined → Studied → Published
 - Toolkit PDFs/XLSX in the repo root (Method Guide, Survey, Interview/Scan, Results, Directory Update, One-Pager)
 
